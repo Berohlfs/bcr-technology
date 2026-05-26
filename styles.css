@@ -709,6 +709,8 @@ body.lang-pt [data-lang="en"] {
 .footer-tagline {
   font-size: 13.5px;
   color: var(--muted);
+  /* align under "BCR Technology" text: brand-mark width (24px) + row gap (10px) */
+  padding-left: 34px;
 }
 
 .footer-meta {
