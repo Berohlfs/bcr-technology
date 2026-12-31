@@ -4,32 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BCR Technology — Software done well. Shipped fast.</title>
-  <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
-  <meta name="description" data-lang="en" content="BCR Technology — Brazilian software studio.">
-  <meta name="description" data-lang="pt" content="BCR Technology — Estúdio de software brasileiro.">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=1">
+  <meta name="description" content="BCR Technology — Brazilian software studio.">
+  <link rel="canonical" href="https://www.bcr.tec.br/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Onest:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script>
-    // Old policy URL, kept working because it may be registered elsewhere
-    if (new URLSearchParams(location.search).get("app_policy") === "ai-health-care-receptionist") {
-      location.replace("ai-health-care-receptionist/privacy/");
-    }
-  </script>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js"></script>
 </head>
-<body class="lang-en">
+<body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="BCR Technology">
-        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-          <path d="M16 3 C24 4 30 10 29 18 C28 26 21 30 14 28 C7 26 2 19 3 12 C4 7 10 3 16 3 Z" fill="#10b981" opacity="0.3"/>
-          <path d="M22 7 C28 9 30 17 25 22 C20 27 12 27 8 22 C4 17 6 11 11 8 C15 5 19 6 22 7 Z" fill="#10b981" opacity="0.55"/>
-          <path d="M11 12 C16 10 22 13 21 19 C20 25 13 26 9 22 C5 18 6 14 11 12 Z" fill="#047857" opacity="0.7"/>
-          <circle cx="23" cy="11" r="4.5" fill="#6ee7b7" opacity="0.9"/>
-          <circle cx="9" cy="22" r="2.2" fill="#064e3b" opacity="0.9"/>
-          <circle cx="25" cy="22" r="1.7" fill="#059669" opacity="0.75"/>
-        </svg>
+        <img class="brand-mark" src="/logo.svg" alt="" width="28" height="28">
         <span class="brand-name">BCR <span>Technology</span></span>
       </a>
       <nav class="primary-nav" aria-label="Primary">
@@ -43,11 +31,11 @@
         <a href="#contact" data-lang="pt">Contato</a>
       </nav>
       <div class="header-actions">
-        <nav class="lang-toggle" aria-label="Language switcher">
-          <button type="button" data-set-lang="en" class="lang-btn">EN</button>
-          <span class="lang-sep">|</span>
-          <button type="button" data-set-lang="pt" class="lang-btn">PT</button>
-        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set-lang="en" class="lang-btn" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" data-set-lang="pt" class="lang-btn" aria-pressed="false">PT</button>
+        </div>
         <a href="#contact" class="btn btn-primary btn-sm header-cta" data-lang="en">Talk to us</a>
         <a href="#contact" class="btn btn-primary btn-sm header-cta" data-lang="pt">Fale conosco</a>
       </div>
@@ -183,10 +171,10 @@
       </div>
     </section>
 
-    <section id="founder" class="section section-founder">
+    <section id="founder" class="section">
       <div class="container founder-grid">
         <div class="founder-portrait">
-          <img src="image-home-bernardo-rohlfs.webp" alt="Bernardo Cruz Rohlfs, founder of BCR Technology" loading="lazy" width="640" height="640">
+          <img src="/image-home-bernardo-rohlfs.webp" alt="Bernardo Cruz Rohlfs, founder of BCR Technology" loading="lazy" width="640" height="640">
         </div>
         <div class="founder-copy">
           <span class="kicker" data-lang="en">Founder</span>
@@ -244,12 +232,12 @@
           <div class="info-row">
             <dt data-lang="en">Phone</dt>
             <dt data-lang="pt">Telefone</dt>
-            <dd><a class="info-link" href="tel:+5531999592002">+55 (31) 9 9959-2002</a></dd>
+            <dd><a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a></dd>
           </div>
           <div class="info-row">
             <dt data-lang="en">Email</dt>
             <dt data-lang="pt">E-mail</dt>
-            <dd><a class="info-link" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a></dd>
+            <dd><a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a></dd>
           </div>
           <div class="info-row">
             <dt data-lang="en">Founder</dt>
@@ -322,48 +310,38 @@
           <a class="btn btn-primary btn-lg" href="mailto:bernardo@bcr.tec.br?subject=Project%20inquiry%20%E2%80%94%20BCR%20Technology" data-lang="en">Email us</a>
           <a class="btn btn-primary btn-lg" href="mailto:bernardo@bcr.tec.br?subject=Contato%20%E2%80%94%20BCR%20Technology" data-lang="pt">Enviar e-mail</a>
           <div class="contact-links">
-            <a class="contact-link" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
-            <span class="contact-sep" aria-hidden="true">·</span>
-            <a class="contact-link" href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
+            <a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
+            <a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
           </div>
         </div>
       </div>
     </section>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <span class="footer-brand-row">
-            <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-              <path d="M16 3 C24 4 30 10 29 18 C28 26 21 30 14 28 C7 26 2 19 3 12 C4 7 10 3 16 3 Z" fill="#10b981" opacity="0.3"/>
-              <path d="M22 7 C28 9 30 17 25 22 C20 27 12 27 8 22 C4 17 6 11 11 8 C15 5 19 6 22 7 Z" fill="#10b981" opacity="0.55"/>
-              <path d="M11 12 C16 10 22 13 21 19 C20 25 13 26 9 22 C5 18 6 14 11 12 Z" fill="#047857" opacity="0.7"/>
-              <circle cx="23" cy="11" r="4.5" fill="#6ee7b7" opacity="0.9"/>
-              <circle cx="9" cy="22" r="2.2" fill="#064e3b" opacity="0.9"/>
-              <circle cx="25" cy="22" r="1.7" fill="#059669" opacity="0.75"/>
-            </svg>
-            <span class="brand-name">BCR <span>Technology</span></span>
-          </span>
-          <span class="footer-tagline" data-lang="en">Software studio.</span>
-          <span class="footer-tagline" data-lang="pt">Software studio.</span>
-        </div>
-        <div class="footer-meta">
-          <p class="footer-contact">
-            <a href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
-            <span aria-hidden="true">·</span>
-            <a href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
-          </p>
-          <p class="footer-contact">
-            <a href="apps/" data-lang="en">Our apps</a>
-            <a href="apps/" data-lang="pt">Nossos apps</a>
-          </p>
-          <p>BCR TECHNOLOGY LTDA ME · CNPJ 57.027.382/0001-64</p>
-          <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
-        </div>
-      </div>
-    </footer>
   </main>
 
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand-row">
+          <img class="brand-mark" src="/logo.svg" alt="" width="24" height="24">
+          <span class="brand-name">BCR <span>Technology</span></span>
+        </span>
+        <span class="footer-tagline" data-lang="en">Software studio.</span>
+        <span class="footer-tagline" data-lang="pt">Software studio.</span>
+      </div>
+      <div class="footer-meta">
+        <p class="footer-contact">
+          <a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
+          <span aria-hidden="true">·</span>
+          <a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
+        </p>
+        <p class="footer-contact">
+          <a class="link-dashed" href="/apps" data-lang="en">Our apps</a>
+          <a class="link-dashed" href="/apps" data-lang="pt">Nossos apps</a>
+        </p>
+        <p>BCR TECHNOLOGY LTDA ME · CNPJ 57.027.382/0001-64</p>
+        <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

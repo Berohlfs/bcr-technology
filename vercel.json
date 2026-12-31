@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        { "type": "query", "key": "app_policy", "value": "ai-health-care-receptionist" }
+      ],
+      "destination": "/ai-health-care-receptionist/privacy",
+      "permanent": true
+    }
+  ]
+}
