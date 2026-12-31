@@ -48,8 +48,6 @@ h2,
 h3,
 p,
 ul,
-dl,
-dd,
 figure {
   margin: 0;
 }
@@ -301,15 +299,6 @@ html[lang="pt-BR"] [data-lang="en"] {
   letter-spacing: -0.035em;
 }
 
-.about-text {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px var(--gap);
-  margin-top: clamp(32px, 4vw, 56px);
-  font-size: 20px;
-  line-height: 1.5;
-}
-
 .values {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -348,28 +337,7 @@ html[lang="pt-BR"] [data-lang="en"] {
   color: var(--muted);
 }
 .founder p {
-  margin-top: 24px;
-}
-.founder h2 + p {
   margin-top: 32px;
-}
-
-/* ─────────── Company ─────────── */
-.info > div {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  gap: 0 32px;
-  padding: 16px 0;
-  border-top: 1px solid var(--line);
-}
-.info > div:last-child {
-  border-bottom: 1px solid var(--line);
-}
-.info dt {
-  color: var(--muted);
-}
-.info dd {
-  overflow-wrap: anywhere;
 }
 
 /* ─────────── Location ─────────── */
@@ -562,7 +530,6 @@ main:has(.contact) + .site-footer .footer-inner {
 /* ─────────── Responsive ─────────── */
 @media (max-width: 860px) {
   .split,
-  .about-text,
   .founder {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -593,13 +560,6 @@ main:has(.contact) + .site-footer .footer-inner {
   }
   .footer-inner {
     flex-direction: column;
-  }
-}
-
-@media (max-width: 480px) {
-  .info > div {
-    grid-template-columns: minmax(0, 1fr);
-    padding: 12px 0;
   }
 }
 
