@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BCR Technology — Software done well. Shipped fast.</title>
-  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=1">
-  <meta name="description" content="BCR Technology — Brazilian software studio.">
+  <title>BCR Technology: Software done well. Shipped fast.</title>
+  <meta name="description" content="BCR Technology, Brazilian software studio.">
   <link rel="canonical" href="https://www.bcr.tec.br/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/script.js"></script>
 </head>
@@ -17,8 +17,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="BCR Technology">
-        <img class="brand-mark" src="/logo.svg" alt="" width="28" height="28">
-        <span class="brand-name">BCR <span>Technology</span></span>
+        <img src="/logo.svg" alt="" width="25" height="26">
+        <span class="brand-name">bcr technology</span>
       </a>
       <nav class="primary-nav" aria-label="Primary">
         <a href="#services" data-lang="en">Services</a>
@@ -30,14 +30,9 @@
         <a href="#contact" data-lang="en">Contact</a>
         <a href="#contact" data-lang="pt">Contato</a>
       </nav>
-      <div class="header-actions">
-        <div class="lang-toggle" role="group" aria-label="Language / Idioma">
-          <button type="button" data-set-lang="en" class="lang-btn" aria-pressed="true">EN</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" data-set-lang="pt" class="lang-btn" aria-pressed="false">PT</button>
-        </div>
-        <a href="#contact" class="btn btn-primary btn-sm header-cta" data-lang="en">Talk to us</a>
-        <a href="#contact" class="btn btn-primary btn-sm header-cta" data-lang="pt">Fale conosco</a>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" class="lang-btn" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="pt" class="lang-btn" aria-pressed="false">PT</button>
       </div>
     </div>
   </header>
@@ -45,107 +40,74 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <h1 class="hero-title" data-lang="en">
-          The best time to build is <span class="accent">now</span>.
-        </h1>
-        <h1 class="hero-title" data-lang="pt">
-          A melhor hora de construir é <span class="accent">agora</span>.
-        </h1>
+        <div class="hero-copy">
+          <h1 data-lang="en">The best time to build is now.</h1>
+          <h1 data-lang="pt">A melhor hora de construir é agora.</h1>
 
-        <p class="hero-sub" data-lang="en">
-          We put modern technology to work for your business — applied where it actually moves the needle.
-        </p>
-        <p class="hero-sub" data-lang="pt">
-          Colocamos a tecnologia moderna para trabalhar pelo seu negócio — aplicada onde realmente faz diferença.
-        </p>
+          <p data-lang="en">We put modern technology to work for your business, applied where it actually moves the needle.</p>
+          <p data-lang="pt">Colocamos a tecnologia moderna para trabalhar pelo seu negócio, aplicada onde realmente faz diferença.</p>
 
-        <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary" data-lang="en">Talk to us</a>
-          <a href="#contact" class="btn btn-primary" data-lang="pt">Fale com a gente</a>
-          <a href="#services" class="btn btn-ghost" data-lang="en">What we focus on →</a>
-          <a href="#services" class="btn btn-ghost" data-lang="pt">No que focamos →</a>
+          <div class="hero-actions">
+            <a href="#contact" class="btn" data-lang="en">Talk to us</a>
+            <a href="#contact" class="btn" data-lang="pt">Fale com a gente</a>
+            <a href="#services" data-lang="en">What we focus on</a>
+            <a href="#services" data-lang="pt">No que focamos</a>
+          </div>
         </div>
       </div>
+      <img class="hero-mark" src="/logo.svg" alt="" width="540" height="560">
     </section>
 
     <section id="services" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker" data-lang="en">Focus</span>
-          <span class="kicker" data-lang="pt">Foco</span>
+      <div class="container split">
+        <div>
           <h2 data-lang="en">Where we put our attention.</h2>
           <h2 data-lang="pt">Onde colocamos nossa atenção.</h2>
-          <p class="section-lead" data-lang="en">
-            Software designed and built with AI throughout the process — from architecture to delivery.
-          </p>
-          <p class="section-lead" data-lang="pt">
-            Software desenhado e construído com IA presente em todo o processo — da arquitetura à entrega.
-          </p>
         </div>
 
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 21 7.5 12 12 3 7.5 12 3"/><polyline points="3 12 12 16.5 21 12"/><polyline points="3 16.5 12 21 21 16.5"/></svg>
+        <div>
+          <p class="lead" data-lang="en">Software designed and built with AI throughout the process, from architecture to delivery.</p>
+          <p class="lead" data-lang="pt">Software desenhado e construído com IA presente em todo o processo, da arquitetura à entrega.</p>
+          <div class="services">
+            <div>
+              <h3 data-lang="en">Architecture & engineering</h3>
+              <h3 data-lang="pt">Arquitetura & engenharia</h3>
+              <p data-lang="en">We start by designing how the software should be built, at the right scale, with the right tradeoffs. Cost-effective, maintainable, and ready to evolve.</p>
+              <p data-lang="pt">Começamos desenhando como o software deve ser construído, na escala certa, com os tradeoffs certos. Eficiente, manutenível e pronto para evoluir.</p>
             </div>
-            <h3 data-lang="en">Architecture & engineering</h3>
-            <h3 data-lang="pt">Arquitetura & engenharia</h3>
-            <p data-lang="en">We start by designing how the software should be built — at the right scale, with the right tradeoffs. Cost-effective, maintainable, and ready to evolve.</p>
-            <p data-lang="pt">Começamos desenhando como o software deve ser construído — na escala certa, com os tradeoffs certos. Eficiente, manutenível e pronto para evoluir.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L13.5 9 L19.5 10.5 L13.5 12 L12 18 L10.5 12 L4.5 10.5 L10.5 9 Z"/><path d="M19 17 L19.7 19 L21.5 19.5 L19.7 20 L19 22 L18.3 20 L16.5 19.5 L18.3 19 Z" stroke-width="1.2"/></svg>
+            <div>
+              <h3 data-lang="en">AI-augmented development</h3>
+              <h3 data-lang="pt">Desenvolvimento aumentado por IA</h3>
+              <p data-lang="en">We use AI tools across the entire workflow to ship faster, without dropping the quality bar. Less boilerplate, more meaningful work.</p>
+              <p data-lang="pt">Usamos ferramentas de IA em todo o fluxo para entregar mais rápido, sem baixar a régua de qualidade. Menos boilerplate, mais trabalho que importa.</p>
             </div>
-            <h3 data-lang="en">AI-augmented development</h3>
-            <h3 data-lang="pt">Desenvolvimento aumentado por IA</h3>
-            <p data-lang="en">We use AI tools across the entire workflow to ship faster — without dropping the quality bar. Less boilerplate, more meaningful work.</p>
-            <p data-lang="pt">Usamos ferramentas de IA em todo o fluxo para entregar mais rápido — sem baixar a régua de qualidade. Menos boilerplate, mais trabalho que importa.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><line x1="9" y1="3" x2="9" y2="6"/><line x1="15" y1="3" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="21"/><line x1="15" y1="18" x2="15" y2="21"/><line x1="3" y1="9" x2="6" y2="9"/><line x1="3" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="21" y2="9"/><line x1="18" y1="15" x2="21" y2="15"/></svg>
+            <div>
+              <h3 data-lang="en">AI in your product</h3>
+              <h3 data-lang="pt">IA no seu produto</h3>
+              <p data-lang="en">When AI fits the problem, we integrate it carefully, choosing the right model, the right pattern, and the right tradeoffs. Added when it solves a real problem.</p>
+              <p data-lang="pt">Quando IA faz sentido para o problema, integramos com cuidado, escolhendo o modelo, o padrão e os tradeoffs certos. Adicionada quando resolve um problema real.</p>
             </div>
-            <h3 data-lang="en">AI in your product</h3>
-            <h3 data-lang="pt">IA no seu produto</h3>
-            <p data-lang="en">When AI fits the problem, we integrate it carefully — choosing the right model, the right pattern, and the right tradeoffs. Added when it solves a real problem.</p>
-            <p data-lang="pt">Quando IA faz sentido para o problema, integramos com cuidado — escolhendo o modelo, o padrão e os tradeoffs certos. Adicionada quando resolve um problema real.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><line x1="7.5" y1="12" x2="16.5" y2="12"/><polyline points="14 9 17 12 14 15"/></svg>
+            <div>
+              <h3 data-lang="en">End-to-end delivery</h3>
+              <h3 data-lang="pt">Entrega de ponta a ponta</h3>
+              <p data-lang="en">From the first sketch to a shipped product, built on modern foundations and the right architecture for the job at hand.</p>
+              <p data-lang="pt">Do primeiro rabisco a um produto entregue, sobre fundações modernas e a arquitetura certa para o que o projeto pede.</p>
             </div>
-            <h3 data-lang="en">End-to-end delivery</h3>
-            <h3 data-lang="pt">Entrega de ponta a ponta</h3>
-            <p data-lang="en">From the first sketch to a shipped product — built on modern foundations and the right architecture for the job at hand.</p>
-            <p data-lang="pt">Do primeiro rabisco a um produto entregue — sobre fundações modernas e a arquitetura certa para o que o projeto pede.</p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section section-alt">
-      <div class="container about-grid">
-        <div class="about-copy">
-          <span class="kicker" data-lang="en">About</span>
-          <span class="kicker" data-lang="pt">Sobre</span>
-          <h2 data-lang="en">Quality and speed — and full transparency about how we get there.</h2>
-          <h2 data-lang="pt">Qualidade e velocidade — e total transparência sobre como chegamos lá.</h2>
-          <p data-lang="en">
-            BCR Technology is a small software studio that takes engineering seriously — and uses every modern tool available, AI included, to ship more in less time. Founded in 2024 by Bernardo Cruz Rohlfs in Minas Gerais, Brazil.
-          </p>
-          <p data-lang="pt">
-            A BCR Technology é um pequeno estúdio de software que leva a engenharia a sério — e usa todas as ferramentas modernas disponíveis, incluindo IA, para entregar mais em menos tempo. Fundada em 2024 por Bernardo Cruz Rohlfs em Minas Gerais, Brasil.
-          </p>
-          <p data-lang="en">
-            We work directly with founders and product teams who want a transparent partner. We share what we're doing, why, and what it costs. We're open-minded and creative by default — and we like clients who want to think alongside us, not just sign off.
-          </p>
-          <p data-lang="pt">
-            Trabalhamos diretamente com fundadores e times de produto que querem um parceiro transparente. Compartilhamos o que estamos fazendo, por que e quanto custa. Somos abertos e criativos por natureza — e gostamos de clientes que querem pensar junto, não só aprovar o que entregamos.
-          </p>
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="about-title" data-lang="en">Quality and speed, and full transparency about how we get there.</h2>
+        <h2 class="about-title" data-lang="pt">Qualidade e velocidade, e total transparência sobre como chegamos lá.</h2>
+
+        <div class="about-text">
+          <p data-lang="en">BCR Technology is a small software studio that takes engineering seriously, and uses every modern tool available, AI included, to ship more in less time. Founded in 2024 by Bernardo Cruz Rohlfs in Minas Gerais, Brazil.</p>
+          <p data-lang="pt">A BCR Technology é um pequeno estúdio de software que leva a engenharia a sério, e usa todas as ferramentas modernas disponíveis, incluindo IA, para entregar mais em menos tempo. Fundada em 2024 por Bernardo Cruz Rohlfs em Minas Gerais, Brasil.</p>
+          <p data-lang="en">We work directly with founders and product teams who want a transparent partner. We share what we're doing, why, and what it costs. We're open-minded and creative by default, and we like clients who want to think alongside us, not just sign off.</p>
+          <p data-lang="pt">Trabalhamos diretamente com fundadores e times de produto que querem um parceiro transparente. Compartilhamos o que estamos fazendo, por que e quanto custa. Somos abertos e criativos por natureza, e gostamos de clientes que querem pensar junto, não só aprovar o que entregamos.</p>
         </div>
 
         <ul class="values">
@@ -158,8 +120,8 @@
           <li>
             <strong data-lang="en">Speed</strong>
             <strong data-lang="pt">Velocidade</strong>
-            <span data-lang="en">AI in the loop across the whole workflow — so we ship more in less time, without lowering the bar.</span>
-            <span data-lang="pt">IA presente em todo o fluxo de trabalho — para entregarmos mais em menos tempo, sem baixar a régua.</span>
+            <span data-lang="en">AI in the loop across the whole workflow, so we ship more in less time, without lowering the bar.</span>
+            <span data-lang="pt">IA presente em todo o fluxo de trabalho, para entregarmos mais em menos tempo, sem baixar a régua.</span>
           </li>
           <li>
             <strong data-lang="en">Transparency</strong>
@@ -172,174 +134,149 @@
     </section>
 
     <section id="founder" class="section">
-      <div class="container founder-grid">
-        <div class="founder-portrait">
+      <div class="container founder">
+        <figure>
           <img src="/image-home-bernardo-rohlfs.webp" alt="Bernardo Cruz Rohlfs, founder of BCR Technology" loading="lazy" width="640" height="640">
-        </div>
-        <div class="founder-copy">
-          <span class="kicker" data-lang="en">Founder</span>
-          <span class="kicker" data-lang="pt">Fundador</span>
-
-          <h2 data-lang="en">Hi — I'm Bernardo.</h2>
-          <h2 data-lang="pt">Olá — eu sou o Bernardo.</h2>
-
-          <p data-lang="en">I'm a Software Engineer with a bachelor's in the field, and I founded BCR Technology in 2024. What I love most is designing and architecting software — and lately, applying AI to both the product itself and the way it gets built.</p>
-          <p data-lang="pt">Sou engenheiro de software com bacharelado na área, e fundei a BCR Technology em 2024. O que mais me motiva é desenhar e arquitetar software — e, hoje, aplicar IA tanto ao produto em si quanto ao jeito que ele é construído.</p>
-
-          <p data-lang="en">I'm hands-on by default. Every project we take on is one I personally work on — from architecture and code to the details that don't always make it into the brief. If we work together, you'll talk directly to the person writing the code.</p>
-          <p data-lang="pt">Sou hands-on por padrão. Em todo projeto que pegamos, eu trabalho pessoalmente — da arquitetura ao código, até os detalhes que nem sempre entram no briefing. Se trabalharmos juntos, você fala direto com quem está escrevendo o código.</p>
-
-          <p class="founder-sig">
+          <figcaption>
             <span data-lang="en">Bernardo Cruz Rohlfs · Founder</span>
             <span data-lang="pt">Bernardo Cruz Rohlfs · Fundador</span>
-          </p>
+          </figcaption>
+        </figure>
+        <div>
+          <h2 data-lang="en">Hi, I'm Bernardo.</h2>
+          <h2 data-lang="pt">Olá, eu sou o Bernardo.</h2>
+
+          <p data-lang="en">I'm a Software Engineer with a bachelor's in the field, and I founded BCR Technology in 2024. What I love most is designing and architecting software, and lately, applying AI to both the product itself and the way it gets built.</p>
+          <p data-lang="pt">Sou engenheiro de software com bacharelado na área, e fundei a BCR Technology em 2024. O que mais me motiva é desenhar e arquitetar software, e, hoje, aplicar IA tanto ao produto em si quanto ao jeito que ele é construído.</p>
+
+          <p data-lang="en">I'm hands-on by default. Every project we take on is one I personally work on, from architecture and code to the details that don't always make it into the brief. If we work together, you'll talk directly to the person writing the code.</p>
+          <p data-lang="pt">Sou hands-on por padrão. Em todo projeto que pegamos, eu trabalho pessoalmente, da arquitetura ao código, até os detalhes que nem sempre entram no briefing. Se trabalharmos juntos, você fala direto com quem está escrevendo o código.</p>
         </div>
       </div>
     </section>
 
     <section id="company" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker" data-lang="en">Company</span>
-          <span class="kicker" data-lang="pt">Empresa</span>
+      <div class="container split">
+        <div>
           <h2 data-lang="en">Official company information</h2>
           <h2 data-lang="pt">Dados oficiais da empresa</h2>
-          <p class="section-lead" data-lang="en">
-            BCR Technology is a registered Brazilian company. Public records below.
-          </p>
-          <p class="section-lead" data-lang="pt">
-            A BCR Technology é uma empresa brasileira registrada. Registros públicos abaixo.
-          </p>
         </div>
 
-        <dl class="info">
-          <div class="info-row">
-            <dt data-lang="en">Legal name</dt>
-            <dt data-lang="pt">Razão social</dt>
-            <dd>BCR TECHNOLOGY LTDA ME</dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Tax ID (CNPJ)</dt>
-            <dt data-lang="pt">CNPJ</dt>
-            <dd>57.027.382/0001-64</dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Location</dt>
-            <dt data-lang="pt">Localização</dt>
-            <dd data-lang="en">Nova Lima, Minas Gerais, Brazil</dd>
-            <dd data-lang="pt">Nova Lima, Minas Gerais, Brasil</dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Phone</dt>
-            <dt data-lang="pt">Telefone</dt>
-            <dd><a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a></dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Email</dt>
-            <dt data-lang="pt">E-mail</dt>
-            <dd><a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a></dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Founder</dt>
-            <dt data-lang="pt">Fundador</dt>
-            <dd>Bernardo Cruz Rohlfs</dd>
-          </div>
-          <div class="info-row">
-            <dt data-lang="en">Founded</dt>
-            <dt data-lang="pt">Fundada em</dt>
-            <dd>2024</dd>
-          </div>
-        </dl>
+        <div>
+          <p class="lead" data-lang="en">BCR Technology is a registered Brazilian company. Public records below.</p>
+          <p class="lead" data-lang="pt">A BCR Technology é uma empresa brasileira registrada. Registros públicos abaixo.</p>
+          <dl class="info">
+            <div>
+              <dt data-lang="en">Legal name</dt>
+              <dt data-lang="pt">Razão social</dt>
+              <dd>BCR TECHNOLOGY LTDA ME</dd>
+            </div>
+            <div>
+              <dt data-lang="en">Tax ID (CNPJ)</dt>
+              <dt data-lang="pt">CNPJ</dt>
+              <dd>57.027.382/0001-64</dd>
+            </div>
+            <div>
+              <dt data-lang="en">Location</dt>
+              <dt data-lang="pt">Localização</dt>
+              <dd data-lang="en">Nova Lima, Minas Gerais, Brazil</dd>
+              <dd data-lang="pt">Nova Lima, Minas Gerais, Brasil</dd>
+            </div>
+            <div>
+              <dt data-lang="en">Phone</dt>
+              <dt data-lang="pt">Telefone</dt>
+              <dd><a href="tel:+5531999592002">+55 (31) 9 9959-2002</a></dd>
+            </div>
+            <div>
+              <dt data-lang="en">Email</dt>
+              <dt data-lang="pt">E-mail</dt>
+              <dd><a href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a></dd>
+            </div>
+            <div>
+              <dt data-lang="en">Founder</dt>
+              <dt data-lang="pt">Fundador</dt>
+              <dd>Bernardo Cruz Rohlfs</dd>
+            </div>
+            <div>
+              <dt data-lang="en">Founded</dt>
+              <dt data-lang="pt">Fundada em</dt>
+              <dd>2024</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <section id="location" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker" data-lang="en">Location</span>
-          <span class="kicker" data-lang="pt">Localização</span>
+    <section id="location" class="section">
+      <div class="container split">
+        <div>
           <h2 data-lang="en">Based in Belo Horizonte, Brazil.</h2>
           <h2 data-lang="pt">Baseados em Belo Horizonte, Brasil.</h2>
-          <p class="section-lead" data-lang="en">A remote-first studio operating out of Minas Gerais. The pin below is a rough reference to the region we work from — not a public office address.</p>
-          <p class="section-lead" data-lang="pt">Um estúdio remote-first operando a partir de Minas Gerais. O marcador abaixo é uma referência aproximada da região em que trabalhamos — não um endereço público de escritório.</p>
         </div>
 
-        <div class="location-grid">
-          <div class="location-info">
+        <div>
+          <p class="lead" data-lang="en">A remote-first studio operating out of Minas Gerais. The map below is a rough reference to the region we work from, not a public office address.</p>
+          <p class="lead" data-lang="pt">Um estúdio remote-first operando a partir de Minas Gerais. O mapa abaixo é uma referência aproximada da região em que trabalhamos, não um endereço público de escritório.</p>
+          <iframe
+            class="map"
+            src="https://maps.google.com/maps?q=Savassi,+Belo+Horizonte+-+MG&z=15&output=embed"
+            title="BCR Technology operating region, approximate area in Belo Horizonte, Minas Gerais"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <div class="map-note">
             <div>
-              <span class="address-label" data-lang="en">Region</span>
-              <span class="address-label" data-lang="pt">Região</span>
-              <p class="address-line">
+              <p class="map-label" data-lang="en">Region</p>
+              <p class="map-label" data-lang="pt">Região</p>
+              <p>
                 Savassi, Belo Horizonte<br>
                 <span data-lang="en">Minas Gerais, Brazil</span>
                 <span data-lang="pt">Minas Gerais, Brasil</span>
               </p>
             </div>
-            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Savassi,+Belo+Horizonte+-+MG/@-19.932652,-43.9362051,15z">
-              <span data-lang="en">View region on Google Maps →</span>
-              <span data-lang="pt">Ver região no Google Maps →</span>
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/place/Savassi,+Belo+Horizonte+-+MG/@-19.932652,-43.9362051,15z">
+              <span data-lang="en">View region on Google Maps</span>
+              <span data-lang="pt">Ver região no Google Maps</span>
             </a>
-          </div>
-
-          <div class="location-map">
-            <iframe
-              src="https://maps.google.com/maps?q=Savassi,+Belo+Horizonte+-+MG&z=15&output=embed"
-              title="BCR Technology operating region — approximate area in Belo Horizonte, Minas Gerais"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section-contact">
-      <div class="container contact-inner">
-        <span class="kicker" data-lang="en">Talk to us</span>
-        <span class="kicker" data-lang="pt">Fale conosco</span>
+    <section id="contact" class="contact">
+      <div class="container">
         <h2 data-lang="en">Got something to build?</h2>
         <h2 data-lang="pt">Tem algo para construir?</h2>
-        <p class="section-lead" data-lang="en">
-          Tell us about it. We reply within a business day, share an honest take, and only take it on if we'd actually be the right fit.
-        </p>
-        <p class="section-lead" data-lang="pt">
-          Conta para a gente. Respondemos em até um dia útil, damos uma opinião honesta e só pegamos o projeto se realmente formos a melhor opção.
-        </p>
+        <p data-lang="en">Tell us about it. We reply within a business day, share an honest take, and only take it on if we'd actually be the right fit.</p>
+        <p data-lang="pt">Conta para a gente. Respondemos em até um dia útil, damos uma opinião honesta e só pegamos o projeto se realmente formos a melhor opção.</p>
 
         <div class="contact-actions">
-          <a class="btn btn-primary btn-lg" href="mailto:bernardo@bcr.tec.br?subject=Project%20inquiry%20%E2%80%94%20BCR%20Technology" data-lang="en">Email us</a>
-          <a class="btn btn-primary btn-lg" href="mailto:bernardo@bcr.tec.br?subject=Contato%20%E2%80%94%20BCR%20Technology" data-lang="pt">Enviar e-mail</a>
-          <div class="contact-links">
-            <a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
-            <a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
-          </div>
+          <a class="btn" href="mailto:bernardo@bcr.tec.br?subject=Project%20inquiry%3A%20BCR%20Technology" data-lang="en">Email us</a>
+          <a class="btn" href="mailto:bernardo@bcr.tec.br?subject=Contato%3A%20BCR%20Technology" data-lang="pt">Enviar e-mail</a>
+          <a href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
+          <a href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="footer-brand-row">
-          <img class="brand-mark" src="/logo.svg" alt="" width="24" height="24">
-          <span class="brand-name">BCR <span>Technology</span></span>
-        </span>
-        <span class="footer-tagline" data-lang="en">Software studio.</span>
-        <span class="footer-tagline" data-lang="pt">Software studio.</span>
-      </div>
-      <div class="footer-meta">
-        <p class="footer-contact">
-          <a class="link-dashed" href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
-          <span aria-hidden="true">·</span>
-          <a class="link-dashed" href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p><strong>BCR Technology</strong></p>
+          <p>Software studio.</p>
+        </div>
+        <div>
+          <p>BCR TECHNOLOGY LTDA ME · <span class="nowrap">CNPJ 57.027.382/0001-64</span></p>
+          <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
+        </div>
+        <p class="footer-links">
+          <a href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
+          <a href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
+          <a href="/apps" data-lang="en">Our apps</a>
+          <a href="/apps" data-lang="pt">Nossos apps</a>
         </p>
-        <p class="footer-contact">
-          <a class="link-dashed" href="/apps" data-lang="en">Our apps</a>
-          <a class="link-dashed" href="/apps" data-lang="pt">Nossos apps</a>
-        </p>
-        <p>BCR TECHNOLOGY LTDA ME · CNPJ 57.027.382/0001-64</p>
-        <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
       </div>
     </div>
   </footer>

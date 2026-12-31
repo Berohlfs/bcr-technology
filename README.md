@@ -14,6 +14,9 @@ Built with plain HTML, CSS, and JavaScript. There is no build step.
 | `apps/index.html` | List of apps, in English and Portuguese |
 | `<app>/privacy/index.html` | Privacy policy of each app, in English |
 | `styles.css` | Styles for every page |
+| `logo.svg` | The "b" mark, used in the header and the home page |
+| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The mark in white on pine, for browser tabs and home screens |
+| `fonts/` | Familjen Grotesk and its licence (SIL OFL) |
 | `script.js` | Language switch and footer year |
 | `vercel.json` | URL format and redirects |
 
@@ -32,7 +35,7 @@ Then open <http://localhost:8000>. The rules in `vercel.json` only apply on Verc
 ## Add an app
 
 1. Copy an existing policy page to `<app>/privacy/index.html`.
-2. Update its title, description, canonical URL and text.
+2. Update its title, description, canonical URL and text. The header and footer are repeated in every page.
 3. Add the app to the list in `apps/index.html`, in both languages.
 
 [bcr.tec.br](https://bcr.tec.br)

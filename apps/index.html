@@ -3,50 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our apps — BCR Technology</title>
+  <title>Our apps | BCR Technology</title>
   <meta name="description" content="Apps by BCR Technology and their privacy policies.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.bcr.tec.br/apps">
-  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <script src="/script.js"></script>
 </head>
-<body>
-  <main class="doc-page">
-    <div class="doc-inner">
-      <div class="doc-top">
-        <a class="doc-back" href="/">← BCR Technology</a>
-        <div class="lang-toggle" role="group" aria-label="Language / Idioma">
-          <button type="button" data-set-lang="en" class="lang-btn" aria-pressed="true">EN</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" data-set-lang="pt" class="lang-btn" aria-pressed="false">PT</button>
-        </div>
+<body class="doc-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="BCR Technology">
+        <img src="/logo.svg" alt="" width="25" height="26">
+        <span class="brand-name">bcr technology</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/#services" data-lang="en">Services</a>
+        <a href="/#services" data-lang="pt">Serviços</a>
+        <a href="/#about" data-lang="en">About</a>
+        <a href="/#about" data-lang="pt">Sobre</a>
+        <a href="/#location" data-lang="en">Location</a>
+        <a href="/#location" data-lang="pt">Localização</a>
+        <a href="/#contact" data-lang="en">Contact</a>
+        <a href="/#contact" data-lang="pt">Contato</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" class="lang-btn" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="pt" class="lang-btn" aria-pressed="false">PT</button>
       </div>
-      <div class="doc-body">
-        <h1 data-lang="en">Our apps</h1>
-        <h1 data-lang="pt">Nossos apps</h1>
+    </div>
+  </header>
 
-        <ul class="app-list">
-          <li>
-            <h2>Wordibo</h2>
+  <main>
+    <div class="container doc">
+      <h1 data-lang="en">Our apps</h1>
+      <h1 data-lang="pt">Nossos apps</h1>
+
+      <ul class="app-list">
+        <li>
+          <h2>Wordibo</h2>
+          <div>
             <p data-lang="en">A personal vocabulary app. Save words you find while reading and review them as flashcards.</p>
             <p data-lang="pt">Um app de vocabulário pessoal. Salve palavras que encontrar durante a leitura e revise com flashcards.</p>
             <a href="/wordibo/privacy" aria-label="Wordibo privacy policy" data-lang="en">Privacy policy</a>
             <a href="/wordibo/privacy" aria-label="Política de privacidade do Wordibo" data-lang="pt">Política de privacidade (em inglês)</a>
-          </li>
-          <li>
-            <h2>AI Health Care Receptionist</h2>
+          </div>
+        </li>
+        <li>
+          <h2>AI Health Care Receptionist</h2>
+          <div>
             <p data-lang="en">Automated customer support over WhatsApp.</p>
             <p data-lang="pt">Atendimento automatizado a clientes pelo WhatsApp.</p>
             <a href="/ai-health-care-receptionist/privacy" aria-label="AI Health Care Receptionist privacy policy" data-lang="en">Privacy policy</a>
             <a href="/ai-health-care-receptionist/privacy" aria-label="Política de privacidade do AI Health Care Receptionist" data-lang="pt">Política de privacidade (em inglês)</a>
-          </li>
-        </ul>
-      </div>
+          </div>
+        </li>
+      </ul>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p><strong>BCR Technology</strong></p>
+          <p>Software studio.</p>
+        </div>
+        <div>
+          <p>BCR TECHNOLOGY LTDA ME · <span class="nowrap">CNPJ 57.027.382/0001-64</span></p>
+          <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
+        </div>
+        <p class="footer-links">
+          <a href="mailto:bernardo@bcr.tec.br">bernardo@bcr.tec.br</a>
+          <a href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
+          <a href="/apps" data-lang="en">Our apps</a>
+          <a href="/apps" data-lang="pt">Nossos apps</a>
+        </p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
