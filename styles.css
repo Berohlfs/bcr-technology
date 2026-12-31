@@ -25,7 +25,7 @@
   /* Typography */
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --font-brand: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-brand: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 
   /* Effects */
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
@@ -93,16 +93,26 @@ body.lang-pt [data-lang="en"] {
 }
 
 .brand {
-  font-family: var(--font-brand);
-  font-weight: 600;
-  font-size: 17px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 10px;
+}
+
+/* Wordmark: lowercase, two weights */
+.brand-name {
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  text-transform: lowercase;
+  white-space: nowrap;
+  color: var(--text);
+}
+.brand-name span {
+  font-weight: 400;
+  color: var(--muted);
 }
 
 .brand-mark {
@@ -111,10 +121,6 @@ body.lang-pt [data-lang="en"] {
   flex-shrink: 0;
   display: block;
   filter: drop-shadow(0 2px 6px rgba(16, 185, 129, 0.25));
-}
-
-.brand-short {
-  display: none;
 }
 
 .primary-nav {
@@ -698,18 +704,13 @@ body.lang-pt [data-lang="en"] {
   height: 24px;
 }
 
-.footer-brand .brand-full {
-  font-family: var(--font-brand);
-  font-weight: 600;
-  font-size: 15px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text);
+.footer-brand .brand-name {
+  font-size: 18px;
 }
 .footer-tagline {
   font-size: 13.5px;
   color: var(--muted);
-  /* align under "BCR Technology" text: brand-mark width (24px) + row gap (10px) */
+  /* align under the wordmark: brand-mark width (24px) + row gap (10px) */
   padding-left: 34px;
 }
 
@@ -762,14 +763,6 @@ body.lang-pt [data-lang="en"] {
 
   .primary-nav {
     display: none;
-  }
-
-  .brand-full {
-    display: none;
-  }
-  .brand-short {
-    display: inline;
-    font-size: 17px;
   }
 
   .header-cta {
