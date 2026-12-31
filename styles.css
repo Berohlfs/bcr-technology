@@ -814,35 +814,18 @@ body.lang-pt [data-lang="en"] {
   }
 }
 
-/* App privacy policy (shown only when ?app_policy=ai-health-care-receptionist) */
-.app-policy-root {
-  display: none;
+/* ─────────── Policy and app pages ─────────── */
+.policy-page {
   min-height: 100vh;
   padding: 48px 0 80px;
   background: var(--bg-soft);
 }
 
-html.app-policy-mode .app-policy-root,
-.app-policy-root.policy-page {
-  display: block;
-}
-
-html.app-policy-mode .site-header,
-html.app-policy-mode main {
-  display: none !important;
-}
-
-.app-policy-inner {
+.policy-inner {
   width: 100%;
   max-width: 640px;
   margin: 0 auto;
   padding: 0 32px;
-}
-
-.app-policy-loading {
-  margin: 0;
-  color: var(--muted);
-  font-size: 15px;
 }
 
 .policy-back {
@@ -918,7 +901,7 @@ html.app-policy-mode main {
   margin-bottom: 6px;
 }
 
-.policy-document .policy-effective {
+.policy-document .policy-date {
   font-size: 14px;
   color: var(--muted);
 }
@@ -960,16 +943,35 @@ html.app-policy-mode main {
   border-top: 1px solid var(--border);
 }
 
-.policy-document .policy-updated {
-  margin-top: 24px;
-  padding-top: 20px;
+.policy-document .app-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.app-list li {
+  margin: 0;
+  padding: 20px 0;
   border-top: 1px solid var(--border);
+}
+.app-list li:last-child {
+  padding-bottom: 0;
+}
+
+.policy-document .app-list h2 {
+  margin: 0 0 4px;
+}
+
+.policy-document .app-list p {
+  margin: 0 0 8px;
+}
+
+.app-list a {
   font-size: 14px;
-  color: var(--muted);
 }
 
 @media (max-width: 720px) {
-  .app-policy-inner {
+  .policy-inner {
     padding: 0 20px;
   }
 

@@ -11,14 +11,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="policies/registry.js"></script>
+  <script>
+    // Old policy URL, kept working because it may be registered elsewhere
+    if (new URLSearchParams(location.search).get("app_policy") === "ai-health-care-receptionist") {
+      location.replace("ai-health-care-receptionist/privacy/");
+    }
+  </script>
 </head>
 <body class="lang-en">
-  <div id="app-policy-root" class="app-policy-root">
-    <div class="app-policy-inner">
-      <p class="app-policy-loading">Loading…</p>
-    </div>
-  </div>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="BCR Technology">
@@ -355,8 +355,8 @@
             <a href="tel:+5531999592002">+55 (31) 9 9959-2002</a>
           </p>
           <p class="footer-contact">
-            <a href="wordibo/privacy/" data-lang="en">Wordibo Privacy Policy</a>
-            <a href="wordibo/privacy/" data-lang="pt">Política de Privacidade do Wordibo</a>
+            <a href="apps/" data-lang="en">Our apps</a>
+            <a href="apps/" data-lang="pt">Nossos apps</a>
           </p>
           <p>BCR TECHNOLOGY LTDA ME · CNPJ 57.027.382/0001-64</p>
           <p>&copy; <span id="year"></span> BCR Technology. <span data-lang="en">All rights reserved.</span><span data-lang="pt">Todos os direitos reservados.</span></p>
@@ -365,7 +365,6 @@
     </footer>
   </main>
 
-  <script src="policies/loader.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
