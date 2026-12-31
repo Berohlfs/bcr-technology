@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 28" fill="#1F4D3A">
-  <path d="M0 0h8v28H0z"/>
-  <circle cx="17.5" cy="18.5" r="9.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54.5 31.6" fill="none" stroke="#1F4D3A" stroke-width="5.2">
+  <!-- b, c and r from one circle; b and c share a stroke -->
+  <path d="M2.6 0v31.6"/>
+  <circle cx="11.6" cy="20" r="9"/>
+  <path d="M35.62 13.31A9 9 0 1 0 35.62 26.69"/>
+  <path d="M43 8.4v23.2M43 20a9 9 0 0 1 9-9h2.5"/>
 </svg>

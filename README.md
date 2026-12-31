@@ -14,8 +14,8 @@ Built with plain HTML, CSS, and JavaScript. There is no build step.
 | `apps/index.html` | List of apps, in English and Portuguese |
 | `<app>/privacy/index.html` | Privacy policy of each app, in English |
 | `styles.css` | Styles for every page |
-| `logo.svg` | The "b" mark, used in the header and the home page |
-| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The mark in white on pine, for browser tabs and home screens |
+| `logo.svg` | The "bcr" letters of the wordmark; "technology" is set in text beside it |
+| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The "b" in white on pine, for browser tabs and home screens |
 | `fonts/` | Familjen Grotesk and its licence (SIL OFL) |
 | `script.js` | Language switch and footer year |
 | `vercel.json` | URL format and redirects |
