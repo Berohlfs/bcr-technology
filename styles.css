@@ -822,7 +822,8 @@ body.lang-pt [data-lang="en"] {
   background: var(--bg-soft);
 }
 
-html.app-policy-mode .app-policy-root {
+html.app-policy-mode .app-policy-root,
+.app-policy-root.policy-page {
   display: block;
 }
 
@@ -894,6 +895,69 @@ html.app-policy-mode main {
 
 .policy-document a:hover {
   text-decoration: underline;
+}
+
+.policy-document h2 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 32px 0 12px;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.policy-document ul {
+  margin: 0 0 14px;
+  padding-left: 22px;
+  color: var(--text-soft);
+  line-height: 1.65;
+}
+
+.policy-document li {
+  margin-bottom: 6px;
+}
+
+.policy-document .policy-effective {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Wide tables scroll inside this wrapper, never the page */
+.policy-table {
+  margin: 0 0 14px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.policy-table table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.policy-table th,
+.policy-table td {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.policy-table th {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.policy-table thead th {
+  background: var(--bg-soft);
+}
+
+.policy-table tbody tr {
+  border-top: 1px solid var(--border);
 }
 
 .policy-document .policy-updated {
